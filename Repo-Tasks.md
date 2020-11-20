@@ -1,0 +1,2 @@
+- [ ] Add repo mail
+- [ ] Add repo password manager
