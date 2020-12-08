@@ -6,3 +6,4 @@
 - [ ] Move npm account owner from kristfal to react-native-mapbox-gl email account
 - [ ] Replace depfu with dependabot
 - [ ] Check how we can utilize gh actions for the repo
+- [ ] move from travis ci to github actions
