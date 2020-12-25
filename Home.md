@@ -7,3 +7,4 @@
 - [ ] Replace depfu with dependabot
 - [ ] Check how we can utilize gh actions for the repo
 - [ ] move from travis ci to github actions
+- [ ] Add examples with screenshots (and)/ gifs to readme
