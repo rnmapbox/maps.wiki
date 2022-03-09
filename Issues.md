@@ -1,1 +1,2 @@
-[Missing version informations](IssueMissingVersionInformation)
+[Missing version informations](Issue missing version information)
+[Missing standalone component](Issue missing standalone component)
