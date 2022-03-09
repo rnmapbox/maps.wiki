@@ -1,1 +1,1 @@
-[[Missing version informations](IssueMissingVersionInformation)]
+[Missing version informations](IssueMissingVersionInformation)
