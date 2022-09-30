@@ -1,7 +1,6 @@
 Collection of upstream bugs:
 
 
-|-----|----|-----|
 |*id*|*has workaround*|*blocked feature*|
 |--|----|----|
 |[iOS - #1599](https://github.com/mapbox/mapbox-maps-ios/issues/1599)|yes|Selecting a MarkerView|
