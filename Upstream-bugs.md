@@ -3,7 +3,7 @@ Collection of upstream bugs:
 
 |*id*|*has workaround*|*blocked feature*|
 |--|----|----|
-|[iOS - #1599](https://github.com/mapbox/mapbox-maps-ios/issues/1599)|yes|Selecting a MarkerView|
+|~[iOS - #1599](https://github.com/mapbox/mapbox-maps-ios/issues/1599)~ fixed+workaround removed|yes|Selecting a MarkerView|
 |[Android - #1723](https://github.com/mapbox/mapbox-maps-android/issues/1723)|yes|Removal of MarkerView cause a crash|
 |[iOS - #1571](https://github.com/mapbox/mapbox-maps-ios/issues/1571)|no|Setting clusterProperties to a reduce expression like `[["+", ["accumulated"], ["get", "sum"]], ["get", "scalerank"]]` on ShapeSource|
 |[iOS - #1641](https://github.com/mapbox/mapbox-maps-ios/issues/1641)|no|Changing GeoJSONSource properties like `clusterMaxZoom` with setSourceProperty doesn't work|
