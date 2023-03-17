@@ -3,8 +3,8 @@ We drop `maplibre` and `mapbox-gl`. MapboxGL was deprecated, and MapLibre is for
 
 # IOS
 
-See (iOS install guide)[https://github.com/rnmapbox/maps/blob/main/ios/install.md#mapbox-maps-sdk-v10]
+See [iOS install guide](https://github.com/rnmapbox/maps/blob/main/ios/install.md#mapbox-maps-sdk-v10)
 
 # Android
 
-See (Android install guide)[https://github.com/rnmapbox/maps/blob/main/android/install.md#mapbox-maps-sdk-v10]
+See [Android install guide](https://github.com/rnmapbox/maps/blob/main/android/install.md#mapbox-maps-sdk-v10)
