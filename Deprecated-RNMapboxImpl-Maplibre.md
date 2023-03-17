@@ -1,5 +1,5 @@
 In `@rnmapbox/maps 10.0`, RNMapboxImpl allows `maplibre` (default), `mapbox`, `mapbox-gl`.
-We drop `maplibre` and `mapbox-gl`. MapboxGL was deprecated, and MapLibre is forked to (maplibre/maplibre-react-native)[https://github.com/maplibre/maplibre-react-native]. Going forward we concentrate all our efforts on `mapbox` 10.* and that requires drop of other implementation.
+We drop `maplibre` and `mapbox-gl`. MapboxGL was deprecated, and MapLibre is forked to [maplibre/maplibre-react-native](https://github.com/maplibre/maplibre-react-native). Going forward we concentrate all our efforts on `mapbox` 10.* and that requires drop of other implementation.
 
 # IOS
 
