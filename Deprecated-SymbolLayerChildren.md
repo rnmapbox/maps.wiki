@@ -20,8 +20,8 @@ Passing a children to symbol layer used to add an image with the snapshot of the
     <View style={{width:20, height:20 ,backgroundColor:'green', borderRadius: 10}}/>
   </Mapbox.Image>
 </Mapbox.Images>
-<Mapbox.SymbolLayer
-id='a-symbo-layer'
+<Mapbox.SymbolLayer 
+  id='a-symbo-layer'
   style={{iconImage: 'image-for-a-symbo-layer'}}
 />
 ```
