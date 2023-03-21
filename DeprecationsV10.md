@@ -1,3 +1,4 @@
 Deprecated implementation:
 * [[Deprecated-RNMapboxImpl-Maplibre]]
 * [[Deprecated-RNMapboxImpl-MapboxGL]]
+* [[Deprecated-SymbolLayerChildren]]
