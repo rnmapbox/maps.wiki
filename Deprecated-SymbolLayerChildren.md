@@ -1,4 +1,4 @@
-Passing a children to symbol layer used to add an image with the snapshot of the children to the style with the same id as the layer, and also set `iconImageName` to this id. It's now deprecated, use the Image.Image component instead.
+Passing a children to symbol layer used to add an image with the snapshot of the children to the style with the same id as the layer, and also set `iconImageName` to this id. It's now deprecated, use the Mapbox.Image component instead.
 
 ### Deprecated
 
