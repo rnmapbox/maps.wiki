@@ -1,0 +1,1 @@
+Callbacks onRegionIsChanging, onRegionDidChange is deprecated, please use onCameraChanged and onMapIdle instead.
