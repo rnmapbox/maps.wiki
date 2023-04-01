@@ -19,9 +19,9 @@ Using images/urls directly in styles
 
    ```jsx
    <Images images={{foo: 'sample-red-100x75.png'}} />
-   <SymbolLayer style={{'sample-red-100x75':   'https://download.samplelib.com/png/sample-red-100x75.png'}}/>
+   <SymbolLayer style={{'sample-red-100x75.png':   'https://download.samplelib.com/png/sample-red-100x75.png'}}/>
    ```
 
 #### Why?
 
-Required a lot of extra code, and it's esp. an issue since image loading is async. The alternative is more flexible.
+Required a lot of extra code, and it's esp. an issue since image loading is async, also it's a leaky abstraction as doesn't work with expressions:. The alternative is more flexible.
