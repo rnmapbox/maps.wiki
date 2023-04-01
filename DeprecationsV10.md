@@ -3,3 +3,4 @@ Deprecated implementation:
 * [[Deprecated-RNMapboxImpl-MapboxGL]]
 * [[Deprecated-SymbolLayerChildren]]
 * [[Deprecated-RegionIsDidChange]]
+* [[Deprecated-URLInIconImages]]
