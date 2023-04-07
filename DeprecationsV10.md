@@ -5,3 +5,4 @@ Deprecated implementation:
 * [[Deprecated-SymbolLayerChildren]]
 * [[Deprecated-RegionIsDidChange]]
 * [[Deprecated-URLInIconImages]]
+* [[Deprecated-ExistringSourceLayer]]
