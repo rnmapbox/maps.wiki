@@ -6,6 +6,8 @@
 <Mapbox.LineLayer id="building-outline" style={{ visibility }} />
 
 <Mapbox.VectorSource id="building" onPress={...} />
+
+<Mapbox.VectorSource /> /* This is equivalent to <Mapbox.VectorSource id="composite" /> */
 ```
 
 ## Replacement:
