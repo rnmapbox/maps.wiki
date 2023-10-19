@@ -3,3 +3,5 @@ Sorry we don't provide free support for this project. It's a community project, 
 * Bug reports without complete isolated examples.
 
 If you need paid support, or consultation, consider [sponsoring](https://github.com/sponsors/rnmapbox) the @rnmapbox/maps project, sponsors get access to the sponsor repo, which has limited amount of support included, or please use [code mentor](https://www.codementor.io/@miklsfazekas).
+
+If you can't afford it you can use our community resources - GitHub Discussions, Discord and StackOverflow.
