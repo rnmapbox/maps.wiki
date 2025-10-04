@@ -6,10 +6,25 @@ The [rnmapbox/sponsors](https://github.com/rnmapbox/sponsors) repository is a pr
 
 As a sponsor with access to the sponsors repository, you get:
 
-- **Priority Support**: Get your questions and issues addressed with higher priority
+- **Priority Support**: Issues posted in the sponsors repository are prioritized and addressed first
+- **Broader Support Coverage**: We provide support for deprecated versions (v10.x), old architecture (Paper/bridge), and niche/experimental features that are not supported in the public repository
 - **Direct Access**: Communicate directly with maintainers
 - **Exclusive Resources**: Access to sponsor-only examples, guides, and documentation
 - **Early Access**: Be the first to know about upcoming features and changes
+
+### What Makes Sponsors Repo Different?
+
+In the main public repository, we only provide active support for:
+- v11+ versions
+- New architecture (Fabric/TurboModules)
+- Mainstream features and configurations
+
+In the **sponsors repository**, we go beyond these limitations and help with:
+- Legacy versions (v10.x and older)
+- Old architecture (Paper/bridge) issues
+- Deprecated features and APIs
+- Niche use cases and experimental configurations
+- Migration assistance from older versions
 
 ## How to Get Access
 
